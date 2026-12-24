@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio Studio",
+  "description": "An editorial personal portfolio showcasing selected design and engineering work, case studies, experience, and an in-app customization editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
